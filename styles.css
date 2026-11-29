@@ -85,12 +85,45 @@ h1 em, h2 em { color: var(--soft); font-weight: 400; }
 .section-wrap { padding: 110px 8%; }
 .intro { background: var(--ivory); }
 .section-kicker { color: var(--antique); margin-bottom: 34px; }
-.intro-grid { display: grid; grid-template-columns: .85fr 1fr; gap: 9%; align-items: center; }
-.portrait-placeholder { min-height: 480px; background: linear-gradient(145deg,#d5bfc0,#8e6875); }
-.intro-copy { max-width: 520px; }
-.intro-copy h2, .section-heading h2, .bespoke h2, .contact h2 { font-size: clamp(36px,4.4vw,58px); margin: 18px 0 22px; }
-.intro-copy h2 em, .section-heading h2 em { color: var(--berry); }
-.large-copy { font-family: var(--serif); font-size: 20px; line-height: 1.65; }
+.intro {
+  background: var(--ivory);
+  overflow: visible;
+}
+
+.intro-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1fr);
+  gap: clamp(32px, 6vw, 90px);
+  align-items: center;
+}
+
+.intro-copy {
+  max-width: 520px;
+  min-width: 0;
+}
+
+.intro-copy .underlined-link {
+  display: inline-flex;
+  align-items: center;
+  margin-top: 24px;
+  margin-bottom: 8px;
+}
+
+@media (max-width: 640px) {
+  .intro-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .portrait-placeholder {
+    min-height: 320px;
+  }
+
+  .intro-copy {
+    padding-top: 0;
+    max-width: 100%;
+  }
+}
 .placeholder-note { font-size: 10px; line-height: 1.7; color: #82777d; font-style: italic; }
 .underlined-link { display: inline-block; margin-top: 20px; padding-bottom: 8px; border-bottom: 1px solid var(--dusty); font-size: 10px; letter-spacing: .1em; text-transform: uppercase; }
 .collections { background: #fff; }
@@ -281,16 +314,4 @@ h1 em, h2 em { color: var(--soft); font-weight: 400; }
     margin-top: 40px;
   }
 }
-  .portrait-placeholder { min-height: 360px; }
-  .intro-copy { padding-top: 20px; }
-  .section-heading { display: block; }
-  .section-heading > p { margin-top: 18px; }
-  .collection-grid { grid-template-columns: 1fr; gap: 35px; }
-  .collection-photo { height: 420px; }
-  .bespoke-image { min-height: 320px; }
-  .bespoke-copy { padding: 65px 8%; }
-  .gallery-grid { grid-template-columns: 1fr 1fr; grid-auto-rows: 170px; }
-  .gallery-tile.tall { grid-row: span 2; }
-  .contact { padding: 75px 7% 60px; }
-  .contact-details { flex-direction: column; gap: 12px; margin-top: 40px; }
-}
+ 
