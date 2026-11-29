@@ -117,7 +117,7 @@ h1 em, h2 em { color: var(--soft); font-weight: 400; }
 @media (max-width: 900px) {
   .site-header {
     padding: 12px 4%;
-    gap: 12px;
+    gap: 10px;
   }
 
   .menu-toggle {
@@ -128,7 +128,7 @@ h1 em, h2 em { color: var(--soft); font-weight: 400; }
     display: flex;
     flex-wrap: nowrap;
     align-items: center;
-    gap: 10px;
+    gap: 8px;
     overflow-x: auto;
     -webkit-overflow-scrolling: touch;
     max-width: 100%;
@@ -136,11 +136,11 @@ h1 em, h2 em { color: var(--soft); font-weight: 400; }
 
   .navigation a {
     padding: 6px 4px;
-    font-size: 9px;
+    font-size: 8.5px;
   }
 
   .nav-cta {
-    padding: 9px 12px;
+    padding: 8px 10px;
   }
 
   .hero {
@@ -172,13 +172,14 @@ h1 em, h2 em { color: var(--soft); font-weight: 400; }
   }
 
   .navigation {
-    gap: 8px;
-    font-size: 8.5px;
+    gap: 6px;
+    font-size: 8px;
   }
 
   .nav-cta {
-    padding: 7px 9px;
+    padding: 6px 8px;
   }
+}
   .hero { display: flex; flex-direction: column; }
   .hero-image { min-height: 320px; order: 2; }
   .hero-content { padding: 55px 8% 65px; }
